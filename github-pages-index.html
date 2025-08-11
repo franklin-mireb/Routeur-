@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mireb CRM - GitHub Pages Demo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-100 min-h-screen">
+    <div class="container mx-auto px-4 py-8">
+        <div class="max-w-4xl mx-auto">
+            <!-- Header -->
+            <div class="bg-gradient-to-r from-orange-500 to-red-500 text-white rounded-lg shadow-lg p-8 mb-8">
+                <div class="flex items-center justify-between">
+                    <div>
+                        <h1 class="text-3xl font-bold flex items-center">
+                            <i class="fas fa-store mr-3"></i>
+                            Mireb CRM - Demo GitHub Pages
+                        </h1>
+                        <p class="text-orange-100 mt-2">Version de démonstration statique</p>
+                    </div>
+                    <div class="text-right">
+                        <div class="bg-white/20 rounded-lg p-3">
+                            <div class="text-sm text-orange-100">Version</div>
+                            <div class="font-bold">2.0.0-static</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Status Cards -->
+            <div class="grid md:grid-cols-2 gap-6 mb-8">
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <h3 class="font-bold text-gray-800">Statut GitHub Pages</h3>
+                            <p class="text-green-600 font-semibold">✅ Déployé avec succès</p>
+                        </div>
+                        <div class="bg-green-100 rounded-full p-3">
+                            <i class="fab fa-github text-green-600 text-xl"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <h3 class="font-bold text-gray-800">Mode de fonctionnement</h3>
+                            <p class="text-blue-600 font-semibold">📱 Interface statique</p>
+                        </div>
+                        <div class="bg-blue-100 rounded-full p-3">
+                            <i class="fas fa-desktop text-blue-600 text-xl"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Authentication Demo -->
+            <div class="bg-white rounded-lg shadow-lg p-6 mb-8">
+                <h2 class="text-xl font-bold text-gray-800 mb-4">
+                    <i class="fas fa-lock mr-2"></i>
+                    Démonstration d'Authentification
+                </h2>
+                <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-4 mb-4">
+                    <div class="flex items-center">
+                        <i class="fas fa-info-circle text-yellow-600 mr-2"></i>
+                        <span class="text-yellow-800">
+                            <strong>Note:</strong> Cette version GitHub Pages simule l'authentification pour la démonstration
+                        </span>
+                    </div>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div class="border rounded-lg p-4">
+                        <h4 class="font-semibold text-gray-700 mb-2">Identifiants Admin</h4>
+                        <div class="space-y-2 text-sm">
+                            <div><strong>Email:</strong> mirebshop@gmail.com</div>
+                            <div><strong>Mot de passe:</strong> Fiacre-19</div>
+                            <div><strong>Rôle:</strong> Administrateur</div>
+                        </div>
+                    </div>
+                    
+                    <div class="border rounded-lg p-4">
+                        <h4 class="font-semibold text-gray-700 mb-2">Statut Session</h4>
+                        <div class="space-y-2 text-sm">
+                            <div id="authStatus" class="text-orange-600">🔓 Non connecté</div>
+                            <button onclick="simulateLogin()" class="bg-orange-500 text-white px-4 py-2 rounded hover:bg-orange-600 transition-colors">
+                                Se connecter (Demo)
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Demo Features -->
+            <div class="bg-white rounded-lg shadow-lg p-6 mb-8">
+                <h2 class="text-xl font-bold text-gray-800 mb-4">
+                    <i class="fas fa-cogs mr-2"></i>
+                    Fonctionnalités Disponibles
+                </h2>
+                <div class="grid md:grid-cols-3 gap-4">
+                    <div class="border rounded-lg p-4 text-center">
+                        <i class="fas fa-plus-circle text-2xl text-green-600 mb-2"></i>
+                        <h4 class="font-semibold">Gestion Produits</h4>
+                        <p class="text-sm text-gray-600 mt-1">Interface d'ajout de produits</p>
+                        <a href="admin-add-product.html" class="inline-block mt-2 bg-green-500 text-white px-3 py-1 rounded text-sm hover:bg-green-600">
+                            Accéder
+                        </a>
+                    </div>
+                    
+                    <div class="border rounded-lg p-4 text-center">
+                        <i class="fas fa-sign-in-alt text-2xl text-blue-600 mb-2"></i>
+                        <h4 class="font-semibold">Page de Connexion</h4>
+                        <p class="text-sm text-gray-600 mt-1">Interface d'authentification</p>
+                        <a href="login.html" class="inline-block mt-2 bg-blue-500 text-white px-3 py-1 rounded text-sm hover:bg-blue-600">
+                            Voir
+                        </a>
+                    </div>
+                    
+                    <div class="border rounded-lg p-4 text-center">
+                        <i class="fas fa-chart-bar text-2xl text-purple-600 mb-2"></i>
+                        <h4 class="font-semibold">Dashboard</h4>
+                        <p class="text-sm text-gray-600 mt-1">Tableau de bord admin</p>
+                        <a href="admin-dashboard.html" class="inline-block mt-2 bg-purple-500 text-white px-3 py-1 rounded text-sm hover:bg-purple-600">
+                            Voir
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Instructions -->
+            <div class="bg-white rounded-lg shadow-lg p-6">
+                <h2 class="text-xl font-bold text-gray-800 mb-4">
+                    <i class="fas fa-book mr-2"></i>
+                    Instructions pour Tests Multi-navigateurs
+                </h2>
+                
+                <div class="space-y-4">
+                    <div class="bg-blue-50 border border-blue-200 rounded-lg p-4">
+                        <h4 class="font-semibold text-blue-800 mb-2">🌐 Test dans différents navigateurs</h4>
+                        <ul class="text-blue-700 space-y-1 text-sm">
+                            <li>• Chrome, Firefox, Safari, Edge</li>
+                            <li>• Modes desktop et mobile</li>
+                            <li>• Test des fonctionnalités JavaScript</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-green-50 border border-green-200 rounded-lg p-4">
+                        <h4 class="font-semibold text-green-800 mb-2">📱 Version Locale Complète</h4>
+                        <p class="text-green-700 text-sm">
+                            Pour tester avec le backend Node.js complet, utilisez:
+                            <code class="bg-white px-2 py-1 rounded">node backend/server-unified.js</code>
+                        </p>
+                    </div>
+                    
+                    <div class="bg-orange-50 border border-orange-200 rounded-lg p-4">
+                        <h4 class="font-semibold text-orange-800 mb-2">🔗 Liens utiles</h4>
+                        <div class="space-y-2 text-sm">
+                            <div>• <a href="https://github.com" class="text-orange-600 underline">Repository GitHub</a></div>
+                            <div>• <a href="mailto:mirebshop@gmail.com" class="text-orange-600 underline">Support technique</a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Simulation d'authentification pour demo
+        function simulateLogin() {
+            const authStatus = document.getElementById('authStatus');
+            authStatus.innerHTML = '🔒 Connecté comme Fiacre Mireb';
+            authStatus.className = 'text-green-600';
+            
+            // Stocker en localStorage pour simulation
+            localStorage.setItem('mireb_demo_token', 'demo_token_' + Date.now());
+            localStorage.setItem('mireb_demo_user', JSON.stringify({
+                email: 'mirebshop@gmail.com',
+                name: 'Fiacre Mireb',
+                role: 'admin'
+            }));
+            
+            // Afficher notification
+            showNotification('Connexion simulée réussie!', 'success');
+        }
+        
+        function showNotification(message, type) {
+            const notification = document.createElement('div');
+            notification.className = `fixed top-4 right-4 p-4 rounded-lg shadow-lg z-50 ${
+                type === 'success' ? 'bg-green-500 text-white' : 'bg-red-500 text-white'
+            }`;
+            notification.innerHTML = `
+                <div class="flex items-center">
+                    <i class="fas fa-check-circle mr-2"></i>
+                    ${message}
+                </div>
+            `;
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.remove();
+            }, 3000);
+        }
+        
+        // Vérifier l'état d'authentification au chargement
+        window.addEventListener('load', () => {
+            const token = localStorage.getItem('mireb_demo_token');
+            if (token) {
+                document.getElementById('authStatus').innerHTML = '🔒 Connecté comme Fiacre Mireb';
+                document.getElementById('authStatus').className = 'text-green-600';
+            }
+        });
+    </script>
+</body>
+</html>
